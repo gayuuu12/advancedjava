@@ -10,10 +10,6 @@ public class Coin {
         if (V == 0) return 0;
 
         int res = Integer.MAX_VALUE;
-
-
-
-
         for (int coin : coins) {
 
             if (coin <= V) {
